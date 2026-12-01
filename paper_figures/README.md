@@ -1,9 +1,13 @@
 # Paper figures: *Stone Skipping Black Holes in Ultralight Dark Matter Solitons*
 
-These scripts regenerate every printed figure of the paper ([arXiv:2602.11512](https://arxiv.org/abs/2602.11512);
-13 figures, Figs. 1-13) from the small deposited data products: per-save black-hole trajectories, the
-`c_nlm(t)` coefficient files and the radial eigenbasis.
+These scripts regenerate every printed figure of the paper as posted on arXiv
+([arXiv:2602.11512](https://arxiv.org/abs/2602.11512) v1-v4; 13 figures, Figs. 1-13) from the small deposited
+data products: per-save black-hole trajectories, the `c_nlm(t)` coefficient files and the radial eigenbasis.
 The large 3-D wavefunction outputs are not needed.
+
+The journal version (Phys. Rev. D, [doi:10.1103/wj53-d51p](https://doi.org/10.1103/wj53-d51p)) has 10
+figures: Figs. 1-9 are unchanged, Fig. 12 here is its Fig. 10, and Figs. 10, 11 and 13 were withdrawn in the
+revision. Their scripts remain here.
 
 Each script reproduces the content and style of the code that made the published figure, and its default
 options are the ones that figure used. Where the original did something unusual (a compressed time axis,

@@ -17,6 +17,16 @@ Default numerics are unchanged. With default options, the a_lm and c_nlm values 
 bitwise identical to version 0.2.0 when run in the same process. Across processes, pyshtools' FFT
 already differed by about 1e-16 relative before this release (see WP2-19).
 
+## [Unreleased]
+
+### Changed
+
+- **R10-05 (A): journal reference.** The paper is in press in Physical Review D
+  ([doi:10.1103/wj53-d51p](https://doi.org/10.1103/wj53-d51p)). README, `CITATION.cff`, `.zenodo.json`,
+  the conventions page and `paper_figures/README.md` give the journal DOI next to arXiv:2602.11512, and say
+  how the figure numbers used here (arXiv v1-v4, 13 figures) map to the journal version (10 figures). No
+  code change.
+
 ## [0.3.0] - 2026-10-18
 
 ### Added

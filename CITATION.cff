@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: >-
   If you use this software, please cite it as below together with the Stone
-  Skipping paper (arXiv:2602.11512) listed under references.
+  Skipping paper (Phys. Rev. D, doi:10.1103/wj53-d51p; arXiv:2602.11512)
+  listed under references.
 type: software
 title: "ULDM Eigenmode Toolkit"
 abstract: >-
@@ -53,9 +54,15 @@ references:
       - family-names: Easther
         given-names: Richard
         orcid: "https://orcid.org/0000-0002-7233-665X"
+    journal: "Physical Review D"
+    status: in-press
     year: 2026
-    doi: 10.48550/arXiv.2602.11512
+    doi: 10.1103/wj53-d51p
     url: "https://arxiv.org/abs/2602.11512"
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.2602.11512
+        description: "arXiv preprint"
   - type: software
     title: "PyUL_SK"
     authors:

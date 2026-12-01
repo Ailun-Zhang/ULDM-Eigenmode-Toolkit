@@ -5,7 +5,8 @@
 A Python library for computing the eigenfunctions $f_{nl}(r)$ of a soliton potential and the spectral
 coefficients $c_{nlm}(t)$ of ultralight dark matter (ULDM) wavefunctions from
 [PyUL_SK](https://github.com/Ailun-Zhang/PyUL_SK) simulations. It is the analysis code of *Stone Skipping
-Black Holes in Ultralight Dark Matter Solitons* (A. Zhang, Y. Wang, J. L. Zagorac and R. Easther,
+Black Holes in Ultralight Dark Matter Solitons* (A. Zhang, Y. Wang, J. L. Zagorac and R. Easther, Physical
+Review D, [doi:10.1103/wj53-d51p](https://doi.org/10.1103/wj53-d51p);
 [arXiv:2602.11512](https://arxiv.org/abs/2602.11512)).
 
 The wavefunction around its centre of mass is expanded in the eigenmodes of the soliton potential:
@@ -461,7 +462,8 @@ Other behaviour changes in 0.3.0 users may notice: `from functions3 import *` no
 
 ## Paper figures and data
 
-[`paper_figures/`](paper_figures/README.md) regenerates all 13 printed figures of the paper with 12 scripts
+[`paper_figures/`](paper_figures/README.md) regenerates all 13 printed figures of arXiv:2602.11512v1-v4 (the
+journal version keeps ten of them: its Figs. 1-9, and Fig. 12 as its Fig. 10) with 12 scripts
 named after the printed figure numbers (`fig01_*.py` ... `fig13_*.py`; `fig06_fig07_cnlm_single_modes.py`
 makes the two single-mode figures 6 and 7) and `make_all_figures.py`. They use the small data products (per-save
 black-hole trajectories or single-file trajectory bundles, the `c_nlm` files and the eigenbasis); the 3-D
@@ -571,15 +573,16 @@ data the data checks are skipped.
 If you use this toolkit, please cite the paper and the software release:
 
 ```bibtex
-@misc{zhang2026stoneskipping,
+@article{zhang2026stoneskipping,
   author        = {Zhang, Alan and Wang, Yourong and Zagorac, J. Luna and Easther, Richard},
   title         = {Stone Skipping Black Holes in Ultralight Dark Matter Solitons},
+  journal       = {Phys. Rev. D},
   year          = {2026},
+  note          = {in press},
+  doi           = {10.1103/wj53-d51p},
   eprint        = {2602.11512},
   archivePrefix = {arXiv},
-  primaryClass  = {astro-ph.CO},
-  doi           = {10.48550/arXiv.2602.11512},
-  url           = {https://arxiv.org/abs/2602.11512}
+  primaryClass  = {astro-ph.CO}
 }
 
 @software{uldm_eigenmode_toolkit,

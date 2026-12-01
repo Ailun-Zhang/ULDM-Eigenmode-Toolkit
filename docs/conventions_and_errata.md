@@ -1,14 +1,16 @@
 # Conventions and errata of the published analysis
 
 This page documents the numerical conventions of the analysis behind *Stone Skipping Black Holes in
-Ultralight Dark Matter Solitons* (A. Zhang, Y. Wang, J. L. Zagorac and R. Easther,
+Ultralight Dark Matter Solitons* (A. Zhang, Y. Wang, J. L. Zagorac and R. Easther, Physical Review D,
+[doi:10.1103/wj53-d51p](https://doi.org/10.1103/wj53-d51p);
 [arXiv:2602.11512](https://arxiv.org/abs/2602.11512)) and the known issues of the code versions that
 produced its figures. The paper itself does not discuss them; this page and the [CHANGELOG](../CHANGELOG.md)
 do.
 
-Figure numbers are those of the printed paper (13 figures; Figs. 6 and 7 are the two single-mode panels
-made by `paper_figures/fig06_fig07_cnlm_single_modes.py`). Where a LaTeX label is quoted, it is marked as a
-label.
+Figure numbers are those of arXiv:2602.11512v1-v4 (13 figures; Figs. 6 and 7 are the two single-mode panels
+made by `paper_figures/fig06_fig07_cnlm_single_modes.py`). In the journal version (10 figures) Figs. 1-9 are
+unchanged, Fig. 12 is Fig. 10, and Figs. 10, 11 and 13 were withdrawn in the revision. Where a LaTeX label
+is quoted, it is marked as a label.
 
 Summary:
 
